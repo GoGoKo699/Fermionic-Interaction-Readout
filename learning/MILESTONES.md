@@ -19,7 +19,7 @@ The 12 background milestones connect the state, frame, measurement, and statisti
 
 **Understanding target.** Interpret a positive trace-one matrix, distinguish the ordinary trace from the normalized trace, and recognize that a density-ratio bound controls expectations of positive operators.
 
-**Dependencies and derivation.** Starting from a register of dimension $`d`$, verify $`\operatorname{Tr}(I/d)=1`$ and derive $`\operatorname{Tr}(\rho F)\ge\kappa\operatorname{Tr}(F)/d`$ for $`F\ge0`$ and $`\rho\ge\kappa I/d`$. This connects spectral bounds to outcome probabilities. [Watrous bridge](ANCHOR.md) · [Model](../science/model.md)
+**Dependencies and derivation.** Starting from a register of dimension $`d`$, verify $`\mathrm{Tr}(I/d)=1`$ and derive $`\mathrm{Tr}(\rho F)\ge\kappa\mathrm{Tr}(F)/d`$ for $`F\ge0`$ and $`\rho\ge\kappa I/d`$. This connects spectral bounds to outcome probabilities. [Watrous bridge](ANCHOR.md) · [Model](../science/model.md)
 
 ### M02 Independent specimens and shared latent variables
 
@@ -75,7 +75,7 @@ The 12 background milestones connect the state, frame, measurement, and statisti
 
 **Understanding target.** Identify POVM effects as positive operators summing to identity. Distinguish the choices available to a jointly measured batch from choices available after each copy has been consumed.
 
-**Dependencies and derivation.** Use M01–M02 to derive $`\operatorname{Tr}(\rho E_y)`$ for one outcome and a product of history-dependent effects for one fully specified sequential transcript. [Watrous bridge](ANCHOR.md) · [Classical-memory proof](../science/classical-memory.md)
+**Dependencies and derivation.** Use M01–M02 to derive $`\mathrm{Tr}(\rho E_y)`$ for one outcome and a product of history-dependent effects for one fully specified sequential transcript. [Watrous bridge](ANCHOR.md) · [Classical-memory proof](../science/classical-memory.md)
 
 ### M09 Trace norm and binary decision
 
@@ -205,7 +205,7 @@ The 12 background milestones connect the state, frame, measurement, and statisti
 
 **Understanding target.** Treat each normalized positive effect as a state and each outcome weight as its reference probability. Connect conditional reference averaging to bounds on projected coefficient vectors.
 
-**Dependencies and derivation.** From M04, M08, and M11, verify $`\sum_y (\operatorname{Tr}E_y/d) (E_y/\operatorname{Tr}E_y)=I/d`$. Apply Cauchy–Schwarz to a test operator to bound the conditional matrix of second moments by identity. [Classical-memory proof](../science/classical-memory.md)
+**Dependencies and derivation.** From M04, M08, and M11, verify $`\sum_y (\mathrm{Tr}E_y/d) (E_y/\mathrm{Tr}E_y)=I/d`$. Apply Cauchy–Schwarz to a test operator to bound the conditional matrix of second moments by identity. [Classical-memory proof](../science/classical-memory.md)
 
 ### M25 Quadratic and quartic coefficient bounds
 

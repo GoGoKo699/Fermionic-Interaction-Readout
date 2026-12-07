@@ -11,7 +11,7 @@ A=i\gamma_1\gamma_2,\qquad B=i\gamma_3\gamma_4,\qquad C=AB,
 \qquad \rho_\pm=\frac{I+aA+bB\pm abC}{d}.
 ```
 
-The coefficients $`a,b`$ are known and positive, with $`a+b+ab\leq 1-\kappa`$ for fixed $`0<\kappa<1`$. The two hypotheses have equal prior probability. The resource statements are uniform in this parameter range with constants that may depend on $`\kappa`$. Both source states commute with fermion parity and satisfy
+The coefficients $`a,b`$ are known and positive, with $`a+b+ab\leq 1-\kappa`$ for fixed $`0\lt\kappa\lt 1`$. The two hypotheses have equal prior probability. The resource statements are uniform in this parameter range with constants that may depend on $`\kappa`$. Both source states commute with fermion parity and satisfy
 
 ```math
 \kappaI/d\;\le\;\rho_\pm\;\le\;(2-\kappa)I/d.

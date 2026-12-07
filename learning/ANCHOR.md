@@ -13,7 +13,7 @@ Read the indicated sections alongside the [30 milestones](MILESTONES.md).
 | Classical relative entropy | [§§5.1.1–5.1.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf) | Use relative entropy to study the distinguishability of two classical outcome laws when each new measurement may depend on previous outcomes. |
 | Invariant averaging | [§7.2.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.7.pdf) | Use invariance of Haar measure to average over the actual orthogonal Majorana frame group. The choice of group and its action are specified in the [frame-averaging proof](../science/twirl.md). |
 
-Watrous's density operator on a register becomes $`\rho_\pm`$ on one fermionic specimen or $`\sigma_{\pm,k}`$ on a batch. For a receiver outcome $`y`$, Watrous's effect $`\mu(y)`$ is the project effect $`E_y`$, with probability $`\operatorname{Tr}(E_y\sigma_{\pm,k})`$. The textbook trace $`\operatorname{Tr}`$ is the ordinary trace. The project also uses the normalized trace $`d^{-1}\operatorname{Tr}`$ on one specimen to give the Majorana monomials unit norm, with $`d=2^m`$.
+Watrous's density operator on a register becomes $`\rho_\pm`$ on one fermionic specimen or $`\sigma_{\pm,k}`$ on a batch. For a receiver outcome $`y`$, Watrous's effect $`\mu(y)`$ is the project effect $`E_y`$, with probability $`\mathrm{Tr}(E_y\sigma_{\pm,k})`$. The textbook trace $`\mathrm{Tr}`$ is the ordinary trace. The project also uses the normalized trace $`d^{-1}\mathrm{Tr}`$ on one specimen to give the Majorana monomials unit norm, with $`d=2^m`$.
 
 ## The fermionic ingredients
 
