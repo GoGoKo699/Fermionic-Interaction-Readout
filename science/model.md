@@ -14,7 +14,7 @@ A=i\gamma_1\gamma_2,\qquad B=i\gamma_3\gamma_4,\qquad C=AB,
 The coefficients $`a,b`$ are known and positive, with $`a+b+ab\leq 1-\kappa`$ for fixed $`0\lt\kappa\lt 1`$. The two hypotheses have equal prior probability. The resource statements are uniform in this parameter range with constants that may depend on $`\kappa`$. Both source states commute with fermion parity and satisfy
 
 ```math
-\kappaI/d\;\le\;\rho_\pm\;\le\;(2-\kappa)I/d.
+\kappa\,I/d\;\le\;\rho_\pm\;\le\;(2-\kappa)I/d.
 ```
 
 The operators $`A,B`$ commute and square to the identity. The plus state factors as $`(I+aA)(I+bB)/d`$ and is the Gibbs state of a quadratic Hamiltonian. Its two active modes have known population biases and the remaining modes are maximally mixed. Both states have quadratic expectations $`\langle A\rangle=a`$ and $`\langle B\rangle=b`$, with all other quadratic expectations zero in this frame. Wick's theorem then predicts $`\langle C\rangle=ab`$, while the minus state has $`\langle C\rangle=-ab`$.
