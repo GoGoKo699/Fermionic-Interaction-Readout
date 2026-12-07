@@ -22,7 +22,7 @@ Here $`m\geq 3`$. Every specimen counts, including every specimen in an uninform
 2. Map the commuting pair parities to occupations with a fixed Gaussian gate between the selected copy modes at each position. Read the occupation parities.
 3. Sum the signs within each group. The product of the two sums over same-group pairs is the score. Compare the sample mean with the calibrated threshold.
 
-For aligned cross-copy controls, one batch uses $`m`$ two-mode Gaussian gates, $`2m`$ occupation reports and $`O(m)`$ classical arithmetic. The protocol uses every batch and requires the three input copies to be available together for readout.
+For aligned cross-copy controls, one batch uses $`m`$ two-mode Gaussian gates, $`2m`$ occupation reports and $`O(m)`$ classical arithmetic. The protocol uses every batch and couples modes across the three input copies.
 
 ## Read the science
 

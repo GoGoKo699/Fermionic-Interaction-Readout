@@ -1,0 +1,20 @@
+# Fermionic Interaction Readout
+
+Two known full-rank thermal hypotheses share their covariance. Under hidden independent Haar Gaussian rotations across batches, the two averaged states are identical at one and two copies. Three aligned copies permit an optimal fixed joint Gaussian readout. At fixed interaction strength its batch cost is Theta(m^4), compared with Theta(m^6) for adaptive single-copy readout with purely classical memory.
+
+## Scientific routes
+
+- [Overview](README.md) — supported hypotheses, sample laws and the constructive receiver.
+- [Source and readout model](science/model.md) — thermal states, input promises, frame and cost conventions.
+- [Exact frame averages](science/twirl.md) — subgroup proof, Gaussian invariance, and unrestricted lower bound.
+- [Fixed joint Gaussian receiver](science/joint-receiver.md) — bridge signs, gate count, score and upper bound.
+- [Classical-memory receiver](science/classical-memory.md) — adaptive consuming-POVM bound and occupation upper bound.
+- [Interpretation](science/interpretation.md) — Wick defect, binary-test scope, and number-conserving drift.
+- [Research sources](references/README.md) — prior commutants, witnesses, receiver primitives and quartic inequality.
+
+## Study and reproduction
+
+- [Learning route](learning/README.md) — entry point for the single educational anchor and milestone map.
+- [Watrous bridge](learning/ANCHOR.md) — textbook sections and local fermionic steps.
+- [Thirty milestones](learning/MILESTONES.md) — preliminary concepts and proof development.
+- [Verification guide](verification/README.md) — dependency-free exact tests and their scope.
